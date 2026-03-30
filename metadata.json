@@ -1,0 +1,5 @@
+{
+  "name": "Chit Chat",
+  "description": "A real-time messaging application with end-to-end encryption, instant delivery status, and group support.",
+  "requestFramePermissions": []
+}
